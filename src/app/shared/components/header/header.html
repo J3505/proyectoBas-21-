@@ -1,0 +1,53 @@
+<!-- <a routerLink="/">Home</a>
+<a routerLink="/about">About</a>
+<a routerLink="/contact">Contact</a>
+<a routerLink="/login">Login</a> -->
+
+
+<nav class="w-full bg-white/80 backdrop-blur border-b border-gray-200 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a
+      routerLink="/"
+      class="text-xl font-bold text-gray-900 hover:text-indigo-600 transition"
+    >
+      MyLanding
+    </a>
+
+    <!-- Links -->
+    <div class="hidden md:flex items-center gap-8">
+      <a
+        routerLink="/home"
+        routerLinkActive="text-indigo-600"
+        class="text-gray-600 font-medium hover:text-indigo-600 transition"
+      >
+        Home
+      </a>
+
+      <a
+        routerLink="/about"
+        routerLinkActive="text-indigo-600"
+        class="text-gray-600 font-medium hover:text-indigo-600 transition"
+      >
+        About
+      </a>
+
+      <a
+        routerLink="/contact"
+        routerLinkActive="text-indigo-600"
+        class="text-gray-600 font-medium hover:text-indigo-600 transition"
+      >
+        Contact
+      </a>
+
+      <!-- CTA -->
+      <a
+        routerLink="/login"
+        class="ml-4 inline-flex items-center rounded-xl bg-indigo-600 px-5 py-2 text-sm font-semibold text-white shadow hover:bg-indigo-700 transition"
+      >
+        Login
+      </a>
+    </div>
+  </div>
+</nav>
